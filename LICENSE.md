@@ -1,4 +1,4 @@
-> Le code du DSFR est sous licence Etalab 2.0, mais son utilisation est encadrée par des [modalités d'utilisation](doc/legal/cgu.md). En raison de son rôle de marqueur d'identité visuelle de l'État, le DSFR ne doit pas être utilisé par des entités extérieures à l'administration, et limite sa réplicabilité en dehors d'un nom de domaine en .gouv.fr. En cas d’usage à des fins trompeuses ou frauduleuses, l'État se réserve le droit d’entreprendre les actions nécessaires pour y mettre un terme.
+> **Attribution.** Le DSCD est dérivé du Système de Design de l'État français (DSFR) v1.15.4, © Service d'Information du Gouvernement (France), <https://github.com/GouvernementFR/dsfr>, réutilisé sous Licence Ouverte / Etalab 2.0 ci-dessous. Dernière mise à jour de l'information réutilisée : 12 octobre 2026. Cette mention ne confère aucun caractère officiel au DSCD et ne suggère aucune caution de l'État français. Les fontes Marianne, le bloc-marque et les autres éléments de la marque de l'État français ont été retirés.
 
 # LICENCE OUVERTE 2.0 / OPEN LICENCE 2.0
 

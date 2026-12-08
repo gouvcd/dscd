@@ -1,6 +1,6 @@
 ---
 name: Proposer une évolution
-about: Suggérer une nouvelle idée, une amélioration, au Système de Design de l'État.
+about: Suggérer une nouvelle idée, une amélioration, au Système de Design de la RDC.
 title: ''
 labels: évolution
 assignees: ''

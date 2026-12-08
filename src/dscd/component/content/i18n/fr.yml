@@ -1,0 +1,14 @@
+title: Contenu médias
+description: Les médias désignent vos contenus photos et vidéos. Lorsqu’ils sont intégré à une page de contenu, il est recommandé de suivre les règles décrites dans la documentation.
+doc: https://www.systeme-de-design.gouv.cd/version-courante/fr/composants/contenu-medias
+
+sample:
+  video:
+    title: 'Vidéo de présentation du service - voir transcription ci-dessous'
+  img:
+    caption: © [Titulaire des droits] 2026
+    link: '[Lien vers la source]'
+    alternative: 'Planche de bande dessinée : un service public au quotidien. Épisode 2 - voir transcription ci-dessous'
+    transcription:
+      title: 'Un service public au quotidien'
+      content: '<p class=\"cd-mb-4v\">Épisode 2 : un service public au quotidien<br><br>Synopsis : Dans un café de Kinshasa, Louise explique à sa mère comment elle a fait sa demande de passeport en ligne, puis comment elle a suivi son dossier jusqu’au retrait.</p><ul><li>Case 1</li></ul><p><em>Intérieur jour, café. Louise et sa mère, plan rapproché.</em><br>LOUISE :<br>J’ai rempli le formulaire en ligne en dix minutes, depuis mon téléphone.</p><ul><li>Case 2</li></ul><p><em>Intérieur jour, café. Plan rapproché sur la mère.</em><br>MÈRE :<br>Et tu as pu suivre ton dossier ?</p><ul><li>Case 3</li></ul><p><em>Intérieur jour, café. Louise montre son écran.</em><br>LOUISE :<br>Oui, j’ai reçu un message à chaque étape, jusqu’au rendez-vous de retrait.</p>'

@@ -214,13 +214,13 @@ const archiveHandler = async (argv) => {
     clean: true,
     minify: true,
     legacy: true,
-    packages: ['dsfr', 'utility']
+    packages: ['dscd', 'utility']
   });
 
   copyFile('./package.json', '.archive/package.json');
   copyFile('./changelog.yml', '.archive/changelog.yml');
   copyDir('./src', '.archive/src');
-  copyDir('./dsfr-doc/storybook', '.archive/storybook');
+  copyDir('./dscd-doc/storybook', '.archive/storybook');
   copyDir('./.config', '.archive/.config');
   copyDir('./dist', '.archive/dist');
 };
@@ -378,7 +378,7 @@ const newPictogramHandler = async (argv) => {
     path: argv.path
   };
 
-  generateNewPictogram(settings.path || './src/dsfr/core/asset/artwork');
+  generateNewPictogram(settings.path || './src/dscd/core/asset/artwork');
 };
 
 yargs
@@ -415,7 +415,7 @@ yargs
   )
   .command(
     'standalone',
-    'compilation pour la version standalone de FranceConnect',
+    'compilation pour la version standalone du bouton de connexion',
     standaloneBuilder,
     standaloneHandler
   )

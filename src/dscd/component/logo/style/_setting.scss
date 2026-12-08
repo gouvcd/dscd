@@ -1,0 +1,14 @@
+////
+/// Logo Setting
+/// @group logo
+////
+
+@use 'src/module/color';
+
+$logo-sizes: (
+  sm: 3v,
+  md: 4v,
+  lg: 5v
+);
+
+$svg-motto: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 180"><defs><symbol id="n" viewBox="0 0 126 90"><g font-family="Public Sans, Arial, sans-serif" font-style="italic" font-weight="700" font-size="24"><text x="0" y="20">Justice</text><text x="0" y="52">Paix</text><text x="0" y="85">Travail</text></g></symbol></defs><use fill="#{color.$absolute-black}" width="126" height="90" x="0" y="0" href="#n"/><use fill="#fff" width="126" height="90" x="126" y="90" href="#n"/></svg>';

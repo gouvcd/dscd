@@ -3,7 +3,7 @@ const { createFile } = require('../utilities/file');
 const { getCguVersion } = require('./version');
 const log = require('../utilities/log');
 
-const CONSENT_FILE_NAME = '.dsfr.yml';
+const CONSENT_FILE_NAME = '.dscd.yml';
 const ACCEPT_LICENSE_KEY = 'accept-license';
 
 const acceptLicense = () => {
@@ -17,7 +17,7 @@ const acceptLicense = () => {
   const consentContent = `${ACCEPT_LICENSE_KEY}: ${cguVersion}\n`;
 
   createFile(consentPath, consentContent);
-  log.info(`Modalités d'utilisation du dsfr acceptées (version ${cguVersion}).`);
+  log.info(`Modalités d'utilisation du dscd acceptées (version ${cguVersion}).`);
 };
 
 module.exports = {

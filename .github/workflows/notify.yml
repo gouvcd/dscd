@@ -93,7 +93,7 @@ jobs:
           TYPE: ${{ env.TYPE }}
           BRANCH: ${{ env.BRANCH }}
           TAG: ${{ env.TAG }}
-          PAT: ${{ secrets.DSFR_ARCHIVE_PAT }}
+          PAT: ${{ secrets.DSCD_ARCHIVE_PAT }}
         run: |
           PAYLOAD=$(jq -n \
             --arg type "$TYPE" \
@@ -105,5 +105,5 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer $PAT" \
             -H "X-GitHub-Api-Version: 2022-11-28" \
-            https://api.github.com/repos/GouvernementFR/dsfr-archive/actions/workflows/collect.yml/dispatches \
+            https://api.github.com/repos/gouvcd/dscd-archive/actions/workflows/collect.yml/dispatches \
             -d "$PAYLOAD"

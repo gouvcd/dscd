@@ -62,7 +62,7 @@ const replaceOldStructureSVG = (svg) => {
   const classes = [...svg.matchAll(/<g class="([^"]*)"/g)];
   let newSvg = svg.replace(/<g/g, '<symbol').replace(/<\/g/g, '</symbol');
   for (const c of classes) {
-    const id = c[1].split('fr-')[1];
+    const id = c[1].split('cd-')[1];
     newSvg = newSvg.replace(` class="${c[1]}"`, '');
     newSvg = newSvg.replace(/<\/svg>/g, `  <use class="${c[1]}" href="#${id}"/>\n</svg>`);
   }

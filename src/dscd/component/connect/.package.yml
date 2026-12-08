@@ -1,0 +1,13 @@
+id: connect
+title: Bouton de connexion
+description: |
+  Le bouton de connexion est un bouton spécifique permettant de se connecter via un service d’identité tiers.
+doc: https://www.systeme-de-design.gouv.cd/version-courante/fr/composants/bouton-de-connexion
+wrapper: col-8
+style:
+  - core
+font-subset:
+  Regular:
+    - default.login
+  Bold:
+    - default.brand

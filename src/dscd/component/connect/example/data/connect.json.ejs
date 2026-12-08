@@ -1,0 +1,15 @@
+<%
+const connect = locals.connect || {};
+
+const data = {
+  markup: connect.markup || 'button',
+  id: connect.id || uniqueId('connect'),
+  login: getText('default.login', 'connect'),
+  brand: getText('default.brand', 'connect', true),
+};
+
+data.link = connect.link ? connect.link : { label: getText(`default.link`, 'connect'), href: getText(`default.href`, 'connect') };
+
+%>
+
+<%- JSON.stringify(data); %>

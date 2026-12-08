@@ -45,14 +45,14 @@ const copyImages = (removeOrphans) => {
 };
 
 const copyAssets = (removeOrphans) => {
-  const src = root('src/dsfr/core/asset/');
+  const src = root('src/dscd/core/asset/');
   const dest = root('dist/');
 
   copyDir(src, dest, ['woff', 'woff2', 'ico', 'jpg', 'png', 'svg', 'webmanifest'], removeOrphans);
 };
 
 const copyIcons = (removeOrphans) => {
-  const src = root('src/dsfr/core/icon/');
+  const src = root('src/dscd/core/icon/');
   const dest = root('dist/icons');
 
   copyDir(src, dest, ['svg', 'png', 'jpg'], removeOrphans);
@@ -75,11 +75,11 @@ const deployFavicons = () => {
 };
 
 const deployStorybook = () => {
-  copyDir(root('dsfr-doc/storybook'), root('public/storybook'));
+  copyDir(root('dscd-doc/storybook'), root('public/storybook'));
 };
 
 const deployDocs = () => {
-  copyDir(root('dsfr-doc/.doc'), root('public'));
+  copyDir(root('dscd-doc/.doc'), root('public'));
 };
 
 const deployFiles = () => {

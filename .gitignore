@@ -3,16 +3,15 @@ node_modules
 /dist
 /example
 /standalone
-/dsfr-doc/storybook
-.dsfr.yml
+/dscd-doc/storybook
 .archive
 .config
-.dsfr
+.dscd
 .doc
 .env
 .vscode
 
-dsfr-sb/*storybook.log
-dsfr-sb/storybook-static/
+dscd-sb/*storybook.log
+dscd-sb/storybook-static/
 
 .DS_Store

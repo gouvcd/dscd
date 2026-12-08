@@ -2,7 +2,7 @@ const fs = require('fs');
 const root = require('../utilities/root');
 const { createFile } = require('../utilities/file');
 
-const utilityColorDir = 'src/dsfr/utility/colors';
+const utilityColorDir = 'src/dscd/utility/colors';
 const moduleVariableDir = 'src/module/color/variable';
 
 const generateColors = async () => {
@@ -27,7 +27,8 @@ const generateColors = async () => {
   for (const context in settingDecisions) {
     const contextSetting = settingDecisions[context];
     const contextDecisions = Array.isArray(contextSetting) ? contextSetting : (contextSetting.decisions || []);
-    const excludedFamilies = Array.isArray(contextSetting && contextSetting.exclude) ? contextSetting.exclude : [];
+    const exclude = contextSetting && contextSetting.exclude;
+    const excludedFamilies = Array.isArray(exclude) ? exclude : (exclude ? [exclude] : []); // a single value parses as a string
 
     for (const usage of contextDecisions) {
       const data = decisionsObj[context][usage];
@@ -39,8 +40,9 @@ const generateColors = async () => {
         if (!families.includes(family)) families.push(family);
 
         for (const tint of tints[family]) {
+          if (excludedFamilies.includes(tint)) continue; // the SCSS excludes by tint (e.g. red-cd inside primary)
           const item = {
-            colorClass: `fr-${context}-${usage}--${tint}`,
+            colorClass: `cd-${context}-${usage}--${tint}`,
             tint: tint,
             usage: usage,
             context: context,

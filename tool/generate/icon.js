@@ -20,8 +20,8 @@ const generateIcon = async (dir) => {
       if (filename.indexOf('--') > -1) {
         const s = filename.split('--');
         switch (s[0]) {
-          case 'fr':
-            family = 'dsfr';
+          case 'cd':
+            family = 'dscd';
             name = s.slice(1).join('--');
             break;
         }

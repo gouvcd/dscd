@@ -1,12 +1,10 @@
-## Sécurité du Système de Design de l'État
+## Sécurité du Système de Design de la RDC
 
-L’équipe derrière le Système de Design de l’État prend les risques liés à la sécurité très au sérieux.
-C’est pour cette raison qu’un audit de sécurité à été réalisé sur l’ensemble des composants et des librairies avant la sortie ainsi que la mise en place de bonnes pratiques (double authentification, signature des paquets, etc.).
+L’équipe du Système de Design de la RDC prend les risques liés à la sécurité très au sérieux.
 
 ### Remonter un problème de sécurité
-Si vous rencontrez un ou plusieurs problèmes de sécurité vous pouvez effectuer une remontée en utilisant le [formulaire dédié](https://gouvfr.atlassian.net/servicedesk/customer/portal/1/group/1/create/4).
 
-Vous recevrez une réponse sous 24 à 48h à travers ce système de ticketing.
+Signalez tout problème de sécurité en privé à l’équipe du DSCD (adresse de contact à définir), et non dans un ticket public.
 
 Merci d’inclure les informations suivantes dans votre remontée dans la mesure du possible :
 * Le type de failles identifiées

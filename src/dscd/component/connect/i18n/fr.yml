@@ -1,0 +1,10 @@
+title: Bouton de connexion
+description: |
+  Le bouton de connexion permet à l’usager de se connecter à un service public via un service d’identité tiers.
+  #
+doc: https://www.systeme-de-design.gouv.cd/version-courante/fr/composants/bouton-de-connexion
+default:
+  login: S’identifier avec
+  brand: '[Nom du service]'
+  link: Qu’est-ce que [Nom du service] ?
+  href: '#'

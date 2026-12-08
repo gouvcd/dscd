@@ -1,14 +1,14 @@
 {
-  "name": "@gouvfr/dsfr",
-  "version": "1.15.4",
-  "description": "Système de Design de l'Etat - DSFR",
-  "repository": "git@github.com:GouvernementFR/dsfr.git",
-  "author": "Service d'Information du Gouvernement <maxime.beaugrand@pm.gouv.fr>",
+  "name": "@gouvcd/dscd",
+  "version": "0.1.0",
+  "description": "Système de Design de la RDC - DSCD",
+  "repository": "git@github.com:gouvcd/dscd.git",
+  "author": "Système de Design de la RDC",
   "license": "etalab-2.0",
   "config": {
-    "prefix": "fr",
-    "namespace": "dsfr",
-    "organisation": "@gouvfr"
+    "prefix": "cd",
+    "namespace": "dscd",
+    "organisation": "@gouvcd"
   },
   "engines": {
     "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
@@ -24,8 +24,7 @@
     "changelog": "node tool/tool.js changelog",
     "serve": "browser-sync start --server --port 8080 --startPath example/",
     "pictogram-converter": "node tool/tool.js pictogram-converter",
-    "upgrade-nexus": "cd dsfr-doc && yarn upgrade-nexus",
-    "preinstall": "node scripts/preinstall.js"
+    "upgrade-nexus": "cd dscd-doc && yarn upgrade-nexus"
   },
   "files": [
     "/dist",
@@ -34,8 +33,6 @@
     "/standalone",
     "/i18n",
     "/example",
-    "/doc",
-    "/scripts",
     "/tool/utilities/log.js",
     "/.config",
     "SECURITY.md",

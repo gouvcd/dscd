@@ -1,0 +1,7 @@
+id: legacy
+title: Systèmes antérieurs
+order: 3
+description: Ce package est utilisé de manière globale pour la compatibilité Internet Explorer 11 du Système de Design de la RDC.
+draft: true
+wrapper: col-8
+module: false

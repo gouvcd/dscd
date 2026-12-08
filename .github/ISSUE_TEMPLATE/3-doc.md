@@ -1,6 +1,6 @@
 ---
 name: Problème sur la documentation
-about: Rapporter une erreur ou proposer une suggestion pour améliorer la documentation du DSFR.
+about: Rapporter une erreur ou proposer une suggestion pour améliorer la documentation du DSCD.
 title: ''
 labels: documentation
 assignees: ''
