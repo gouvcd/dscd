@@ -2,7 +2,14 @@
   "name": "@gouvcd/dscd",
   "version": "0.2.1",
   "description": "Système de Design de la RDC - DSCD",
-  "repository": "git@github.com:gouvcd/dscd.git",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gouvcd/dscd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gouvcd/dscd/issues"
+  },
+  "homepage": "https://github.com/gouvcd/dscd#readme",
   "author": "Système de Design de la RDC",
   "license": "etalab-2.0",
   "config": {
