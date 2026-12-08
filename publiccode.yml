@@ -21,9 +21,9 @@ description:
     longDescription: |
       Le Système de Design de la RDC (ci-après, le **DSCD**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-      Il est dérivé du Système de Design de l'État français (DSFR), réutilisé sous Licence Ouverte / Etalab 2.0.
+      Il est dérivé du Système de Design de l'État français (DSFR), voir NOTICE.md.
 legal:
-  license: etalab-2.0
+  license: MIT
 maintenance:
   type: internal
   contacts: []

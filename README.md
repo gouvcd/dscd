@@ -4,14 +4,14 @@
 
 Le Système de Design de la RDC (ci-après, le **DSCD**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-L'outil est dérivé du [DSFR](https://github.com/GouvernementFR/dsfr) (Système de Design de l'État français), voir [LICENSE.md](LICENSE.md).
+L'outil est dérivé du [DSFR](https://github.com/GouvernementFR/dsfr) (Système de Design de l'État français), voir [NOTICE.md](NOTICE.md).
 
 
 [Voir la documentation officielle](https://www.systeme-de-design.gouv.cd).
 
 ## Licence
 
-Le code est sous [Licence Ouverte / Etalab 2.0](LICENSE.md), avec mention de la source DSFR. La police Public Sans est sous SIL Open Font License 1.1.
+Le code est sous licence MIT, voir [LICENSE.md](LICENSE.md) ; les mentions de paternité sont dans [NOTICE.md](NOTICE.md). La police Public Sans est sous SIL Open Font License 1.1.
 
 Le bloc-marque est un texte provisoire : les armoiries de la RDC ne seront ajoutées qu'avec les fichiers officiels et l'autorisation des autorités compétentes.
 

@@ -167,7 +167,7 @@ Puisque cette page s'affiche en cas d'erreur serveur et que le DSCD ne peut êtr
     <title>Erreur serveur</title>
     <style>
         /*!
- * DSCD v1.10.2 | SPDX-License-Identifier: Etalab-2.0 | License-Filename: LICENSE.md | restricted use (see terms and conditions)
+ * DSCD v1.10.2 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md
  */
         @charset "UTF-8";
 

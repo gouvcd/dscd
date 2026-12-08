@@ -11,7 +11,7 @@
   },
   "homepage": "https://github.com/gouvcd/dscd#readme",
   "author": "Système de Design de la RDC",
-  "license": "etalab-2.0",
+  "license": "MIT",
   "config": {
     "prefix": "cd",
     "namespace": "dscd",
@@ -46,6 +46,7 @@
     "CONTRIBUTING.md",
     "CHANGELOG.md",
     "LICENSE.md",
+    "NOTICE.md",
     "README.md",
     "publiccode.yml"
   ],
